@@ -1,0 +1,8 @@
+target/
+.bsp/
+.idea/
+.DS_Store
+*.class
+*.log
+project/project/
+project/target/
